@@ -44,6 +44,7 @@ jobs:
             examples/camera*.cfg
             packaging/K2Plus.cfg
             packaging/K2Pro.cfg
+            packaging/K2.cfg
 
   build:
     needs: changes

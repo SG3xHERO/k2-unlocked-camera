@@ -75,7 +75,7 @@ between samples whenever no other client needs the camera.
 
 The NV12 route requires the GStreamer helper and platform hardware decoder.
 JPEG requests can fall back to software decoding and encoding. Packaged profiles
-use 1920 × 1080 for K2 Plus and 1280 × 720 for K2 Pro, both at 15 FPS. See the
+use 1920 × 1080 for K2 Plus and 1280 × 720 for K2 Pro and K2, all at 15 FPS. See the
 [architecture](docs/development/architecture.md) and [snapshot API](docs/api/http.md#snapshot)
 for lifecycle, formats, and error behavior.
 

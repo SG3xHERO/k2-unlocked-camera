@@ -28,7 +28,7 @@ Copy a [configuration template](../examples/) to `local/camera.cfg`. Keep device
 
 The packaged service prefers the GStreamer hardware snapshot helper for JPEG and 640 × 360 NV12 output. JPEG requests can fall back to `/usr/lib/k2-unlocked/camera/k2-camera-snapshot`, then to the configured `ffmpeg` executable. The NV12 route requires the GStreamer helper. All paths select a fresh frame from the same H.264 capture source.
 
-The camera package supplies `K2Plus.cfg` at 1920×1080 and `K2Pro.cfg` at 1280×720, both at 15 FPS. K2 application settings obtains the factory model from K2 System and installs the matching file as `k2-unlocked-services/camera.cfg`. The camera service reads that file at startup; it does not need to read the factory identity itself. Existing camera settings remain in place until a camera package settings update replaces them, with the previous settings backed up by K2 application settings.
+The camera package supplies `K2Plus.cfg` at 1920×1080, and `K2Pro.cfg` and `K2.cfg` at 1280×720, all at 15 FPS. K2 application settings obtains the factory model from K2 System and installs the matching file as `k2-unlocked-services/camera.cfg`. The camera service reads that file at startup; it does not need to read the factory identity itself. Existing camera settings remain in place until a camera package settings update replaces them, with the previous settings backed up by K2 application settings.
 
 The packaged profiles set `cloud_viewer_port = 1985`. If you retain an existing Camera configuration, add that setting to enable the private listener for Creality Cloud and Creality Print.
 
